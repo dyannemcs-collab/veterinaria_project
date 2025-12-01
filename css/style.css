@@ -1,0 +1,64 @@
+
+body {
+    /* Fondo muy suave para contraste */
+    background-color: #c5c4e9; 
+    /* Asegura que el contenido ocupe toda la altura */
+    min-height: 100vh;
+}
+
+/* --- Estilos de la Barra de Navegación (Navbar) --- */
+.header-custom {
+    /* Color principal de la clínica: un verde/azul turquesa */
+    background-color: #443c86 !important; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra ligera para elevar */
+}
+
+/* Estilo para los enlaces de navegación */
+.header-custom .nav-link {
+    color: rgb(212, 153, 252) !important; /* Asegura texto blanco */
+    font-weight: 500;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.header-custom .nav-link:hover {
+    background-color: rgb(235, 234, 234); /* Sutil efecto hover */
+}
+
+/* --- Estilos del Contenedor Principal (Main Content) --- */
+.container-custom {
+    /* Fondo blanco para el contenido */
+    background-color: rgb(194, 174, 219); 
+    /* Sombra elegante para destacar el contenido */
+    box-shadow: 0 4px 12px rgb(242, 239, 239);
+    /* Bordes redondeados */
+    border-radius: 10px;
+    /* Relleno interno por defecto de 1rem (16px) */
+}
+
+/* Ajustes para el container principal en la etiqueta <main> */
+main .container-custom {
+    /* Margen superior/inferior para separarlo del navbar */
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* --- Estilos de Tablas --- */
+/* Hacer que los encabezados de las tablas sean más visibles */
+.table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+/* --- Estilos de Botones y Formularios --- */
+/* Pequeño ajuste en el color principal de Bootstrap (opcional) */
+.btn-primary {
+    background-color: #d9c6f3;
+    border-color: #ebe7ee;
+}
+
+.btn-primary:hover {
+    background-color: #c9a8eb;
+    border-color: #c9a8eb;
+}
